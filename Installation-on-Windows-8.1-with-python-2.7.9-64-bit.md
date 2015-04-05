@@ -39,16 +39,20 @@ gives following error,
 Here's the procedure that led to successful installation. In my system, python 2.7.9 is already installed on system's path variable. I have Visual Studio 2013 installed on my computer.
 
 I fired up a "vs2012 x86 Native Tools Command Prompt" from start menu. Then applied these commands,
+
     SET VS100COMNTOOLS=%VS120COMNTOOLS%
     SET VS90COMNTOOLS=%VS120COMNTOOLS%
 
 Then cloned latest spade from github (this step is important, because old version from google code did not work for me)
-    git clone 
 
-cd to the source spade directory. then run
+    git clone https://github.com/javipalanca/spade.wiki.git
+
+cd to the source spade directory where you cloned. Then run,
+
     python setup.py install
 
 this will give an error ending with
+
     Processing dependencies for SPADE==2.2
     Searching for pywin32
     Reading https://pypi.python.org/simple/pywin32/
@@ -60,7 +64,8 @@ this will give an error ending with
 
 But don't be alarmed. Simply install pywin32-219.win-amd64-py2.7.exe from http://sourceforge.net/projects/pywin32/files/pywin32/
 
-and run the command again. This will give you this,
+And the, run the command again. This will succeed with following output,
+
     python setup.py install
     running install
     running bdist_egg
