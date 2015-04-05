@@ -62,7 +62,7 @@ this will give an error ending with
     No local packages or download links found for pywin32
     error: Could not find suitable distribution for Requirement.parse('pywin32')
 
-But don't be alarmed. Simply install pywin32-219.win-amd64-py2.7.exe from http://sourceforge.net/projects/pywin32/files/pywin32/
+But don't be alarmed. Simply install pywin32-219.win-amd64-py2.7.exe from http://sourceforge.net/projects/pywin32/files/pywin32/ If you get an error at the end of installation, look into this, http://stackoverflow.com/questions/11106281/error-installing-and-running-pywin32-2-7/21081675#comment47074519_21081675
 
 And the, run the command again. This will succeed with following output,
 
