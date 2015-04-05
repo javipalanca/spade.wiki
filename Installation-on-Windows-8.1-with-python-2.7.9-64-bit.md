@@ -64,7 +64,7 @@ this will give an error ending with
 
 But don't be alarmed. Simply install pywin32-219.win-amd64-py2.7.exe from http://sourceforge.net/projects/pywin32/files/pywin32/ If you get an error at the end of installation, look into this, http://stackoverflow.com/questions/11106281/error-installing-and-running-pywin32-2-7/21081675#comment47074519_21081675
 
-And the, run the command again. This will succeed with following output,
+And then, run the command again. This will succeed with following output,
 
     python setup.py install
     running install
