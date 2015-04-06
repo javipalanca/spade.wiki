@@ -1,5 +1,10 @@
-    pip install spade
-gives following error,
+Before proceeding with installation be informed that,
+1 spade 2.2 with python 3 does not work, you need to have python 2 installed on your computer
+2 This instruction document is for Windows
+3 You need Visual Studio or mingw, this instruction document is for Visual Studio. If you don't have Visual Studio you can download from here: https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx and install
+4. You need to git clone the code from https://github.com/javipalanca/spade
+
+If you try regular pip installation of spade instead of using the code from github, you'll encouter following error,
 
     pip.exe install SPADE
     Downloading/unpacking SPADE
@@ -43,7 +48,9 @@ I fired up a "vs2012 x86 Native Tools Command Prompt" from start menu. Then appl
     SET VS100COMNTOOLS=%VS120COMNTOOLS%
     SET VS90COMNTOOLS=%VS120COMNTOOLS%
 
-Then cloned latest spade from github (this step is important, because old version from google code did not work for me)
+%VS120COMNTOOLS is for Visual Studio 2013, %VS110COMNTOOLS is for Visual Studio 2012 and so on. If you have a different version of Visual Studio installed this might be useful.
+
+Then I cloned latest spade from github (this step is important, because old version from google code did not work for me)
 
     git clone https://github.com/javipalanca/spade.wiki.git
 
