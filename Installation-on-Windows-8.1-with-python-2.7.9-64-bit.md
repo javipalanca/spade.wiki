@@ -1,8 +1,8 @@
 Before proceeding with installation be informed that,
-1 spade 2.2 with python 3 does not work, you need to have python 2 installed on your computer
-2 This instruction document is for Windows
-3 You need Visual Studio or mingw, this instruction document is for Visual Studio. If you don't have Visual Studio you can download from here: https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx and install
-4. You need to git clone the code from https://github.com/javipalanca/spade
+ 1 spade 2.2 with python 3 does not work, you need to have python 2 installed on your computer
+ 2 This instruction document is for Windows
+ 3 You need Visual Studio or mingw, this instruction document is for Visual Studio. If you don't have Visual Studio you can download from here: https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx and install
+ 4 You need to git clone the code from https://github.com/javipalanca/spade
 
 If you try regular pip installation of spade instead of using the code from github, you'll encouter following error,
 
